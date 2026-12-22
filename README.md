@@ -12,11 +12,24 @@ Solte uma música na janela (mp3, wav, flac, ogg, m4a ou aiff) e espere a separa
 
 - desligar faixas, deixar só algumas tocando (Solo) e mudar o volume de cada uma;
 - mudar o BPM, da metade ao dobro, sem alterar o tom, para tirar um trecho difícil mais devagar;
-- ver o tom da música em cifra, como Em ou G;
+- ver o tom da música em cifra, como Em ou G, e mudar em até 6 semitons sem alterar a velocidade;
+- repetir um trecho sem parar, para treinar;
+- selecionar várias faixas e ligar o Solo ou desligar todas de uma vez;
 - salvar a música separada em uma pasta de projeto, para abrir depois sem esperar a separação;
 - salvar a mistura do jeito que está tocando, as faixas em arquivos separados ou só um pedaço de uma delas.
 
-Para salvar um pedaço, arraste o mouse na onda e clique com o botão direito na faixa. As misturas e as faixas são salvas em wav.
+Para repetir um trecho, arraste o mouse na onda para marcar e aperte L. Aperte L de novo para parar de repetir. Para salvar um pedaço, marque do mesmo jeito e clique com o botão direito na faixa. As misturas e as faixas são salvas em wav.
+
+A mudança de tom não vale para a bateria, que fica como na gravação. Quanto maior a mudança, mais artificial a voz fica.
+
+| Tecla | O que faz |
+|---|---|
+| Espaço | toca e pausa |
+| L | repete o trecho marcado |
+| S | liga ou desliga o Solo das faixas selecionadas |
+| M | desliga ou liga as faixas selecionadas |
+
+Para selecionar, clique no nome da faixa. Ctrl e clique junta ou tira uma, e Shift e clique pega todas até ela. Solar uma faixa tira o Solo das outras; para ouvir várias em Solo, selecione o grupo e aperte S.
 
 Um projeto guarda também os volumes, o BPM e o tom, e abre em cerca de 1 segundo. Uma música de 4min34 ocupa uns 340 MB.
 
