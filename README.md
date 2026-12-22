@@ -12,9 +12,12 @@ Solte uma música na janela (mp3, wav, flac, ogg, m4a ou aiff) e espere a separa
 
 - desligar faixas, deixar só algumas tocando (Solo) e mudar o volume de cada uma;
 - mudar o BPM, da metade ao dobro, sem alterar o tom, para tirar um trecho difícil mais devagar;
+- ver o tom da música em cifra, como Em ou G;
 - salvar a mistura do jeito que está tocando, as faixas em arquivos separados ou só um pedaço de uma delas.
 
 Para salvar um pedaço, arraste o mouse na onda e clique com o botão direito na faixa. Tudo é salvo em wav.
+
+As 8 últimas músicas ficam em "Músicas recentes", no menu inicial.
 
 A separação acontece no seu computador. A música não é enviada para lugar nenhum, e depois de instalado o programa funciona sem internet.
 
@@ -41,6 +44,8 @@ Para atualizar, baixe o `Setup.exe` novo e instale por cima. O modelo não é ba
 A separação não é perfeita. Às vezes sobra um pouco de um instrumento na faixa do outro. O que não é voz, bateria, baixo, guitarra nem piano vai para "outros".
 
 O BPM é detectado pela bateria e pode aparecer como o dobro ou a metade do que você espera. Isso não atrapalha a mudança de velocidade.
+
+O tom também pode sair errado, principalmente em trechos curtos. Nos testes, acertou 7 de 9 músicas. Quando dois tons quase empatam, aparecem os dois.
 
 ## Uso pessoal
 
