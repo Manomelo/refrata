@@ -13,11 +13,14 @@ Solte uma música na janela (mp3, wav, flac, ogg, m4a ou aiff) e espere a separa
 - desligar faixas, deixar só algumas tocando (Solo) e mudar o volume de cada uma;
 - mudar o BPM, da metade ao dobro, sem alterar o tom, para tirar um trecho difícil mais devagar;
 - ver o tom da música em cifra, como Em ou G;
+- salvar a música separada em uma pasta de projeto, para abrir depois sem esperar a separação;
 - salvar a mistura do jeito que está tocando, as faixas em arquivos separados ou só um pedaço de uma delas.
 
-Para salvar um pedaço, arraste o mouse na onda e clique com o botão direito na faixa. Tudo é salvo em wav.
+Para salvar um pedaço, arraste o mouse na onda e clique com o botão direito na faixa. As misturas e as faixas são salvas em wav.
 
-As 8 últimas músicas ficam em "Músicas recentes", no menu inicial.
+Um projeto guarda também os volumes, o BPM e o tom, e abre em cerca de 1 segundo. Uma música de 4min34 ocupa uns 340 MB.
+
+As 8 últimas músicas e projetos ficam em "Músicas recentes", no menu inicial.
 
 A separação acontece no seu computador. A música não é enviada para lugar nenhum, e depois de instalado o programa funciona sem internet.
 
